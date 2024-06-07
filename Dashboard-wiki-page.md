@@ -25,7 +25,7 @@ The dashboard page features several interactive elements and sections:
 ### Features
 
 #### Contribution Graph
-- **Inactive:** No contributions. <img src="https://via.placeholder.com/15/FFFFFF/000000?text=+" style="border: 1px solid #000000;">
+- **Inactive:** No contributions. <img src="https://via.placeholder.com/15/FFFFFF/000000?text=+" style="border: 1px solid #ffffff;">
 - **Active:** 1 contribution. ![light green box](https://via.placeholder.com/15/00FF00/000000?text=+)
 - **More Active:** 2 contributions. ![medium green box](https://via.placeholder.com/15/008000/000000?text=+)
 - **Most Active:** 3 or more contributions. ![dark green box](https://via.placeholder.com/15/004000/000000?text=+)
