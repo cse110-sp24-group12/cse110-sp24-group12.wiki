@@ -25,10 +25,11 @@ The dashboard page features several interactive elements and sections:
 ### Features
 
 #### Contribution Graph
-- **Inactive:** No contributions.
-- **Active:** 1 contribution.
-- **More Active:** 2 contributions.
-- **Most Active:** 3 or more contributions.
+- **Inactive:** No contributions. ![white box](https://via.placeholder.com/15/FFFFFF/000000?text=+)
+- **Active:** 1 contribution. ![light green box](https://via.placeholder.com/15/00FF00/000000?text=+)
+- **More Active:** 2 contributions. ![medium green box](https://via.placeholder.com/15/008000/000000?text=+)
+- **Most Active:** 3 or more contributions. ![dark green box](https://via.placeholder.com/15/004000/000000?text=+)
+
 
 #### List of Entries
 - **Checkbox:** Mark tasks as complete.
