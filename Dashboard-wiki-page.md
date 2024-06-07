@@ -45,8 +45,11 @@ The dashboard page features several interactive elements and sections:
 No image.
   - **7-13 days:**  
 <img src="https://github.com/cse110-sp24-group12/cse110-sp24-group12/assets/130006438/3580db0e-16bf-4c9b-a974-7a336fec7d4e" height="100">  
-  - **14-20 days:**  
+
+  - **14-20 days:** 
+
 <img src="https://github.com/cse110-sp24-group12/cse110-sp24-group12/assets/130006438/f8e56d31-2110-40ac-a845-5f5535f3a34f" height="100">  
+
   - **21-27 days:**  
 <img src="https://github.com/cse110-sp24-group12/cse110-sp24-group12/assets/130006438/f0fda3d8-9680-4309-a958-a43f616b01ee" height="100">  
   - **28-34 days:**  
