@@ -59,7 +59,7 @@ The dashboard page features several interactive elements and sections:
 
     <img src="https://github.com/cse110-sp24-group12/cse110-sp24-group12/assets/130006438/25938384-077a-4160-8156-f9a3149910ac" height="100">  
  
- - **35-41 days:**  
+  - **35-41 days:**  
 
     <img src="https://github.com/cse110-sp24-group12/cse110-sp24-group12/assets/130006438/113a45b4-ceb3-404c-b4d1-4e94b3e4f755" height="100">  
 
