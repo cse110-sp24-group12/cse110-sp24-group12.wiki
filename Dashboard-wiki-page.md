@@ -42,9 +42,10 @@ The dashboard page features several interactive elements and sections:
 #### Streaks
 - Tracks consecutive days of activity.
   - **1-6 days:** 
-No image.
+      No image.
   - **7-13 days:**  
-<img src="https://github.com/cse110-sp24-group12/cse110-sp24-group12/assets/130006438/3580db0e-16bf-4c9b-a974-7a336fec7d4e" height="100">  
+
+    <img src="https://github.com/cse110-sp24-group12/cse110-sp24-group12/assets/130006438/3580db0e-16bf-4c9b-a974-7a336fec7d4e" height="100">  
 
   - **14-20 days:** 
 
@@ -72,7 +73,7 @@ No image.
 
   - **60+ days:**  
     
-    <img src="https://github.com/cse110-sp24-group12/cse110-sp24-group12/blob/main/source/images/8is.png" height="100">
+  <img src="https://github.com/cse110-sp24-group12/cse110-sp24-group12/blob/main/source/images/8is.png" height="100">
 
 
 
