@@ -43,22 +43,23 @@ The dashboard page features several interactive elements and sections:
 - Tracks consecutive days of activity.
   - **1-6 days:** 
 No image.
-  - **7-13 days:**
-<img src="https://github.com/cse110-sp24-group12/cse110-sp24-group12/assets/130006438/3580db0e-16bf-4c9b-a974-7a336fec7d4e" width="100" height="100">
-  - **14-20 days:** 
-<img src="https://github.com/cse110-sp24-group12/cse110-sp24-group12/assets/130006438/f8e56d31-2110-40ac-a845-5f5535f3a34f" width="100" height="100">
-  - **21-27 days:** 
-<img src="https://github.com/cse110-sp24-group12/cse110-sp24-group12/assets/130006438/f0fda3d8-9680-4309-a958-a43f616b01ee" width="100" height="100">
-  - **28-34 days:** 
-<img src="https://github.com/cse110-sp24-group12/cse110-sp24-group12/assets/130006438/25938384-077a-4160-8156-f9a3149910ac" width="100" height="100">
-  - **35-41 days:** 
-<img src="https://github.com/cse110-sp24-group12/cse110-sp24-group12/assets/130006438/113a45b4-ceb3-404c-b4d1-4e94b3e4f755" width="100" height="100">
-  - **42-48 days:** 
-<img src="https://github.com/cse110-sp24-group12/cse110-sp24-group12/assets/130006438/a7c4cd17-bb48-49e3-9927-fcffb969e39d" width="100" height="100">
-  - **49-59 days:** 
-<img src="https://github.com/cse110-sp24-group12/cse110-sp24-group12/blob/main/source/images/7is.png" width="100" height="100">
-  - **60+ days:** 
-<img src="https://github.com/cse110-sp24-group12/cse110-sp24-group12/blob/main/source/images/8is.png" width="100" height="100">
+  - **7-13 days:**  
+<img src="https://github.com/cse110-sp24-group12/cse110-sp24-group12/assets/130006438/3580db0e-16bf-4c9b-a974-7a336fec7d4e" height="100">  
+  - **14-20 days:**  
+<img src="https://github.com/cse110-sp24-group12/cse110-sp24-group12/assets/130006438/f8e56d31-2110-40ac-a845-5f5535f3a34f" height="100">  
+  - **21-27 days:**  
+<img src="https://github.com/cse110-sp24-group12/cse110-sp24-group12/assets/130006438/f0fda3d8-9680-4309-a958-a43f616b01ee" height="100">  
+  - **28-34 days:**  
+<img src="https://github.com/cse110-sp24-group12/cse110-sp24-group12/assets/130006438/25938384-077a-4160-8156-f9a3149910ac" height="100">  
+  - **35-41 days:**  
+<img src="https://github.com/cse110-sp24-group12/cse110-sp24-group12/assets/130006438/113a45b4-ceb3-404c-b4d1-4e94b3e4f755" height="100">  
+  - **42-48 days:**  
+<img src="https://github.com/cse110-sp24-group12/cse110-sp24-group12/assets/130006438/a7c4cd17-bb48-49e3-9927-fcffb969e39d" height="100">  
+  - **49-59 days:**  
+<img src="https://github.com/cse110-sp24-group12/cse110-sp24-group12/blob/main/source/images/7is.png" height="100">  
+  - **60+ days:**  
+<img src="https://github.com/cse110-sp24-group12/cse110-sp24-group12/blob/main/source/images/8is.png" height="100">
+
 
 
 For more detailed information, refer to the [GitHub repository](https://github.com/cse110-sp24-group12/cse110-sp24-group12).
