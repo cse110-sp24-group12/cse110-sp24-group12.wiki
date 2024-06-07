@@ -48,7 +48,7 @@ The dashboard page features several interactive elements and sections:
   - **28-34 days:** ![4is](https://github.com/cse110-sp24-group12/cse110-sp24-group12/assets/130006438/25938384-077a-4160-8156-f9a3149910ac)
   - **35-41 days:** ![5is](https://github.com/cse110-sp24-group12/cse110-sp24-group12/assets/130006438/113a45b4-ceb3-404c-b4d1-4e94b3e4f755)
   - **42-48 days:** ![6is](https://github.com/cse110-sp24-group12/cse110-sp24-group12/assets/130006438/a7c4cd17-bb48-49e3-9927-fcffb969e39d)
- - **49-59 days:** ![7is](https://github.com/cse110-sp24-group12/cse110-sp24-group12/assets/130006438/a7c4cd17-bb48-49e3-9927-fcffb969e39d)
+ - **49-59 days:** source/images/7is.png![thanos hand](https://github.com/cse110-sp24-group12/cse110-sp24-group12/blob/main/source/images/7is.png)
  - **60+ days:** ![8is](https://github.com/cse110-sp24-group12/cse110-sp24-group12/assets/130006438/a7c4cd17-bb48-49e3-9927-fcffb969e39d)
 
 For more detailed information, refer to the [GitHub repository](https://github.com/cse110-sp24-group12/cse110-sp24-group12).
