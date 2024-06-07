@@ -25,7 +25,7 @@ The dashboard page features several interactive elements and sections:
 ### Features
 
 #### Contribution Graph
-- **Inactive:** No contributions. ![white box](https://via.placeholder.com/15/FFFFFF/000000?text=+)
+- **Inactive:** No contributions. ![white box with border](https://via.placeholder.com/15/FFFFFF/CCCCCC?text=+)
 - **Active:** 1 contribution. ![light green box](https://via.placeholder.com/15/00FF00/000000?text=+)
 - **More Active:** 2 contributions. ![medium green box](https://via.placeholder.com/15/008000/000000?text=+)
 - **Most Active:** 3 or more contributions. ![dark green box](https://via.placeholder.com/15/004000/000000?text=+)
