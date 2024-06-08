@@ -1,6 +1,6 @@
 # Password Wiki Page
 ## Overview
-The login page allows the user to lock their journal behind a password
+The login page allows the user to lock their journal behind a password, allowing for safe and easy access to their personal developer journal
 ## How it works
 The login page has a couple of options:
 ### **Create Password**
