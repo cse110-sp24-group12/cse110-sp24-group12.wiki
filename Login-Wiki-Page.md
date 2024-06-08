@@ -18,7 +18,7 @@ The login page has a couple of options:
 - Should work everywhere a text box is displayed (Unlock, when creating password, etc.)
 ### **Password Encryption**
 - The password that our users create is safely encrypted for security, and functions as a way to give a user-specific experience. 
-- Once your password is created, it is immediately encrypted, and is decrypted upon attempted use for an accurate response to password entry
+- Once your password is created, it is immediately encrypted, and is decrypted upon attempted use for an accurate response upon password entry
 ### **Password Requirements**
 - We force a user to create a password that is six characters or longer in length to ensure that the password can not be easily guessed 
 - Security precaution so our users can have a safe experience with our developer journal
